@@ -2,7 +2,7 @@
   "name": "finance-tools",
   "packageManager": "yarn@4.10.3",
   "devDependencies": {
-    "@types/node": "^24.5.2",
+    "@types/node": "^26.0.0",
     "typescript": "^5.9.2",
     "vitest": "^3.2.4"
   },
